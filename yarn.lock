@@ -1160,10 +1160,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@fontsource/open-sans@npm:^5.3.0":
-  version: 5.3.0
-  resolution: "@fontsource/open-sans@npm:5.3.0"
-  checksum: 10c0/c52a583617187cb731d2606b7f22337168db055df7600f79ad42a37d44764065ff1fe060069467c43a086296f43a6ffc0328dd2c8031c459bfb60d253f2522d6
+"@fontsource/open-sans@npm:^5.3.1":
+  version: 5.3.1
+  resolution: "@fontsource/open-sans@npm:5.3.1"
+  checksum: 10c0/becfbf6bf063b92542f7b5b6cf3bd3fd5fab535f5c69004a7636d09193597df9f0ac5ed0b30d3cf4f1b2a6390d30d9bee71978946390b923837708b35ffc7fad
   languageName: node
   linkType: hard
 
@@ -6476,7 +6476,7 @@ __metadata:
     "@chakra-ui/react": "npm:^3.36.1"
     "@emotion/react": "npm:^11.14.0"
     "@emotion/styled": "npm:^11.14.1"
-    "@fontsource/open-sans": "npm:^5.3.0"
+    "@fontsource/open-sans": "npm:^5.3.1"
     "@next/font": "npm:14.2.15"
     "@types/node": "npm:24.19.2"
     "@types/react": "npm:19.2.18"
