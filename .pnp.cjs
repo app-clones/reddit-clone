@@ -34,15 +34,15 @@ const RAW_RUNTIME_STATE =
           ["@fontsource/open-sans", "npm:5.3.1"],\
           ["@next/font", "virtual:d7d584432701e9ea6acdd476eb5d09493d9311a1872e43ddb39d153287f62a8a75fb5f5f5153c41bed85dcb0e8e2ff4d5227d4ed722c36351c5eff7fe5fb4096#npm:14.2.15"],\
           ["@types/node", "npm:24.19.5"],\
-          ["@types/react", "npm:19.2.18"],\
-          ["@types/react-dom", "virtual:d7d584432701e9ea6acdd476eb5d09493d9311a1872e43ddb39d153287f62a8a75fb5f5f5153c41bed85dcb0e8e2ff4d5227d4ed722c36351c5eff7fe5fb4096#npm:19.2.4"],\
+          ["@types/react", "npm:19.3.4"],\
+          ["@types/react-dom", "virtual:d7d584432701e9ea6acdd476eb5d09493d9311a1872e43ddb39d153287f62a8a75fb5f5f5153c41bed85dcb0e8e2ff4d5227d4ed722c36351c5eff7fe5fb4096#npm:19.3.0"],\
           ["eslint", "virtual:d7d584432701e9ea6acdd476eb5d09493d9311a1872e43ddb39d153287f62a8a75fb5f5f5153c41bed85dcb0e8e2ff4d5227d4ed722c36351c5eff7fe5fb4096#npm:10.17.0"],\
           ["eslint-config-next", "virtual:d7d584432701e9ea6acdd476eb5d09493d9311a1872e43ddb39d153287f62a8a75fb5f5f5153c41bed85dcb0e8e2ff4d5227d4ed722c36351c5eff7fe5fb4096#npm:16.1.6"],\
           ["firebase", "npm:12.12.1"],\
           ["framer-motion", "virtual:d7d584432701e9ea6acdd476eb5d09493d9311a1872e43ddb39d153287f62a8a75fb5f5f5153c41bed85dcb0e8e2ff4d5227d4ed722c36351c5eff7fe5fb4096#npm:12.38.0"],\
           ["next", "virtual:d7d584432701e9ea6acdd476eb5d09493d9311a1872e43ddb39d153287f62a8a75fb5f5f5153c41bed85dcb0e8e2ff4d5227d4ed722c36351c5eff7fe5fb4096#npm:16.4.5"],\
-          ["react", "npm:19.2.8"],\
-          ["react-dom", "virtual:d7d584432701e9ea6acdd476eb5d09493d9311a1872e43ddb39d153287f62a8a75fb5f5f5153c41bed85dcb0e8e2ff4d5227d4ed722c36351c5eff7fe5fb4096#npm:19.2.8"],\
+          ["react", "npm:19.3.1"],\
+          ["react-dom", "virtual:d7d584432701e9ea6acdd476eb5d09493d9311a1872e43ddb39d153287f62a8a75fb5f5f5153c41bed85dcb0e8e2ff4d5227d4ed722c36351c5eff7fe5fb4096#npm:19.3.1"],\
           ["recoil", "virtual:d7d584432701e9ea6acdd476eb5d09493d9311a1872e43ddb39d153287f62a8a75fb5f5f5153c41bed85dcb0e8e2ff4d5227d4ed722c36351c5eff7fe5fb4096#npm:0.7.7"],\
           ["reddit-clone", "workspace:."],\
           ["typescript", "patch:typescript@npm%3A5.9.3#optional!builtin<compat/typescript>::version=5.9.3&hash=5786d5"]\
@@ -72,8 +72,8 @@ const RAW_RUNTIME_STATE =
         "packageDependencies": [\
           ["@ark-ui/react", "virtual:4ec039da92e37bce110912688971baf053c99a7c6bd0eec64f7ba2079f650e5cd3368bc3282b9b572d57c3a96fa542afac72b9a6e37f2436cc3dd12c662572b4#npm:5.40.0"],\
           ["@internationalized/date", "npm:3.12.4"],\
-          ["@types/react", "npm:19.2.18"],\
-          ["@types/react-dom", "virtual:d7d584432701e9ea6acdd476eb5d09493d9311a1872e43ddb39d153287f62a8a75fb5f5f5153c41bed85dcb0e8e2ff4d5227d4ed722c36351c5eff7fe5fb4096#npm:19.2.4"],\
+          ["@types/react", "npm:19.3.4"],\
+          ["@types/react-dom", "virtual:d7d584432701e9ea6acdd476eb5d09493d9311a1872e43ddb39d153287f62a8a75fb5f5f5153c41bed85dcb0e8e2ff4d5227d4ed722c36351c5eff7fe5fb4096#npm:19.3.0"],\
           ["@zag-js/accordion", "npm:1.47.0"],\
           ["@zag-js/anatomy", "npm:1.47.0"],\
           ["@zag-js/angle-slider", "npm:1.47.0"],\
@@ -142,8 +142,8 @@ const RAW_RUNTIME_STATE =
           ["@zag-js/tree-view", "npm:1.47.0"],\
           ["@zag-js/types", "npm:1.47.0"],\
           ["@zag-js/utils", "npm:1.47.0"],\
-          ["react", "npm:19.2.8"],\
-          ["react-dom", "virtual:d7d584432701e9ea6acdd476eb5d09493d9311a1872e43ddb39d153287f62a8a75fb5f5f5153c41bed85dcb0e8e2ff4d5227d4ed722c36351c5eff7fe5fb4096#npm:19.2.8"]\
+          ["react", "npm:19.3.1"],\
+          ["react-dom", "virtual:d7d584432701e9ea6acdd476eb5d09493d9311a1872e43ddb39d153287f62a8a75fb5f5f5153c41bed85dcb0e8e2ff4d5227d4ed722c36351c5eff7fe5fb4096#npm:19.3.1"]\
         ],\
         "packagePeers": [\
           "@types/react-dom",\
@@ -465,11 +465,11 @@ const RAW_RUNTIME_STATE =
           ["@emotion/utils", "npm:1.4.2"],\
           ["@pandacss/is-valid-prop", "npm:1.4.3"],\
           ["@types/emotion__react", null],\
-          ["@types/react", "npm:19.2.18"],\
-          ["@types/react-dom", "virtual:d7d584432701e9ea6acdd476eb5d09493d9311a1872e43ddb39d153287f62a8a75fb5f5f5153c41bed85dcb0e8e2ff4d5227d4ed722c36351c5eff7fe5fb4096#npm:19.2.4"],\
+          ["@types/react", "npm:19.3.4"],\
+          ["@types/react-dom", "virtual:d7d584432701e9ea6acdd476eb5d09493d9311a1872e43ddb39d153287f62a8a75fb5f5f5153c41bed85dcb0e8e2ff4d5227d4ed722c36351c5eff7fe5fb4096#npm:19.3.0"],\
           ["csstype", "npm:3.2.3"],\
-          ["react", "npm:19.2.8"],\
-          ["react-dom", "virtual:d7d584432701e9ea6acdd476eb5d09493d9311a1872e43ddb39d153287f62a8a75fb5f5f5153c41bed85dcb0e8e2ff4d5227d4ed722c36351c5eff7fe5fb4096#npm:19.2.8"]\
+          ["react", "npm:19.3.1"],\
+          ["react-dom", "virtual:d7d584432701e9ea6acdd476eb5d09493d9311a1872e43ddb39d153287f62a8a75fb5f5f5153c41bed85dcb0e8e2ff4d5227d4ed722c36351c5eff7fe5fb4096#npm:19.3.1"]\
         ],\
         "packagePeers": [\
           "@emotion/react",\
@@ -581,9 +581,9 @@ const RAW_RUNTIME_STATE =
           ["@emotion/use-insertion-effect-with-fallbacks", "virtual:4ec039da92e37bce110912688971baf053c99a7c6bd0eec64f7ba2079f650e5cd3368bc3282b9b572d57c3a96fa542afac72b9a6e37f2436cc3dd12c662572b4#npm:1.2.0"],\
           ["@emotion/utils", "npm:1.4.2"],\
           ["@emotion/weak-memoize", "npm:0.4.0"],\
-          ["@types/react", "npm:19.2.18"],\
+          ["@types/react", "npm:19.3.4"],\
           ["hoist-non-react-statics", "npm:3.3.2"],\
-          ["react", "npm:19.2.8"]\
+          ["react", "npm:19.3.1"]\
         ],\
         "packagePeers": [\
           "@types/react",\
@@ -635,8 +635,8 @@ const RAW_RUNTIME_STATE =
           ["@emotion/use-insertion-effect-with-fallbacks", "virtual:4ec039da92e37bce110912688971baf053c99a7c6bd0eec64f7ba2079f650e5cd3368bc3282b9b572d57c3a96fa542afac72b9a6e37f2436cc3dd12c662572b4#npm:1.2.0"],\
           ["@emotion/utils", "npm:1.4.2"],\
           ["@types/emotion__react", null],\
-          ["@types/react", "npm:19.2.18"],\
-          ["react", "npm:19.2.8"]\
+          ["@types/react", "npm:19.3.4"],\
+          ["react", "npm:19.3.1"]\
         ],\
         "packagePeers": [\
           "@emotion/react",\
@@ -668,8 +668,8 @@ const RAW_RUNTIME_STATE =
         "packageLocation": "./.yarn/__virtual__/@emotion-use-insertion-effect-with-fallbacks-virtual-1f34ad7565/7/runner/cache/others/berry/cache/@emotion-use-insertion-effect-with-fallbacks-npm-1.2.0-a897c3d989-10c0.zip/node_modules/@emotion/use-insertion-effect-with-fallbacks/",\
         "packageDependencies": [\
           ["@emotion/use-insertion-effect-with-fallbacks", "virtual:4ec039da92e37bce110912688971baf053c99a7c6bd0eec64f7ba2079f650e5cd3368bc3282b9b572d57c3a96fa542afac72b9a6e37f2436cc3dd12c662572b4#npm:1.2.0"],\
-          ["@types/react", "npm:19.2.18"],\
-          ["react", "npm:19.2.8"]\
+          ["@types/react", "npm:19.3.4"],\
+          ["react", "npm:19.3.1"]\
         ],\
         "packagePeers": [\
           "@types/react",\
@@ -2734,28 +2734,28 @@ const RAW_RUNTIME_STATE =
       }]\
     ]],\
     ["@types/react", [\
-      ["npm:19.2.18", {\
-        "packageLocation": "../../../../../../runner/cache/others/berry/cache/@types-react-npm-19.2.18-a2c9e04529-10c0.zip/node_modules/@types/react/",\
+      ["npm:19.3.4", {\
+        "packageLocation": "../../../../../../runner/cache/others/berry/cache/@types-react-npm-19.3.4-067be5600f-10c0.zip/node_modules/@types/react/",\
         "packageDependencies": [\
-          ["@types/react", "npm:19.2.18"],\
+          ["@types/react", "npm:19.3.4"],\
           ["csstype", "npm:3.2.3"]\
         ],\
         "linkType": "HARD"\
       }]\
     ]],\
     ["@types/react-dom", [\
-      ["npm:19.2.4", {\
-        "packageLocation": "../../../../../../runner/cache/others/berry/cache/@types-react-dom-npm-19.2.4-5a71297524-10c0.zip/node_modules/@types/react-dom/",\
+      ["npm:19.3.0", {\
+        "packageLocation": "../../../../../../runner/cache/others/berry/cache/@types-react-dom-npm-19.3.0-e77fb15a66-10c0.zip/node_modules/@types/react-dom/",\
         "packageDependencies": [\
-          ["@types/react-dom", "npm:19.2.4"]\
+          ["@types/react-dom", "npm:19.3.0"]\
         ],\
         "linkType": "SOFT"\
       }],\
-      ["virtual:d7d584432701e9ea6acdd476eb5d09493d9311a1872e43ddb39d153287f62a8a75fb5f5f5153c41bed85dcb0e8e2ff4d5227d4ed722c36351c5eff7fe5fb4096#npm:19.2.4", {\
-        "packageLocation": "./.yarn/__virtual__/@types-react-dom-virtual-c71984cd2e/7/runner/cache/others/berry/cache/@types-react-dom-npm-19.2.4-5a71297524-10c0.zip/node_modules/@types/react-dom/",\
+      ["virtual:d7d584432701e9ea6acdd476eb5d09493d9311a1872e43ddb39d153287f62a8a75fb5f5f5153c41bed85dcb0e8e2ff4d5227d4ed722c36351c5eff7fe5fb4096#npm:19.3.0", {\
+        "packageLocation": "./.yarn/__virtual__/@types-react-dom-virtual-8a7b05dae9/7/runner/cache/others/berry/cache/@types-react-dom-npm-19.3.0-e77fb15a66-10c0.zip/node_modules/@types/react-dom/",\
         "packageDependencies": [\
-          ["@types/react", "npm:19.2.18"],\
-          ["@types/react-dom", "virtual:d7d584432701e9ea6acdd476eb5d09493d9311a1872e43ddb39d153287f62a8a75fb5f5f5153c41bed85dcb0e8e2ff4d5227d4ed722c36351c5eff7fe5fb4096#npm:19.2.4"]\
+          ["@types/react", "npm:19.3.4"],\
+          ["@types/react-dom", "virtual:d7d584432701e9ea6acdd476eb5d09493d9311a1872e43ddb39d153287f62a8a75fb5f5f5153c41bed85dcb0e8e2ff4d5227d4ed722c36351c5eff7fe5fb4096#npm:19.3.0"]\
         ],\
         "packagePeers": [\
           "@types/react"\
@@ -3768,15 +3768,15 @@ const RAW_RUNTIME_STATE =
       ["virtual:613c44c44ff3dd24594828135548a083981248dccf5b5158d376076720e4912a50200d4e2e4cd87fd95cacbcd4dcb885a6c4824412dc97813236bf95974fc634#npm:1.47.0", {\
         "packageLocation": "./.yarn/__virtual__/@zag-js-react-virtual-51e9c21d6a/7/runner/cache/others/berry/cache/@zag-js-react-npm-1.47.0-689a333b3b-10c0.zip/node_modules/@zag-js/react/",\
         "packageDependencies": [\
-          ["@types/react", "npm:19.2.18"],\
-          ["@types/react-dom", "virtual:d7d584432701e9ea6acdd476eb5d09493d9311a1872e43ddb39d153287f62a8a75fb5f5f5153c41bed85dcb0e8e2ff4d5227d4ed722c36351c5eff7fe5fb4096#npm:19.2.4"],\
+          ["@types/react", "npm:19.3.4"],\
+          ["@types/react-dom", "virtual:d7d584432701e9ea6acdd476eb5d09493d9311a1872e43ddb39d153287f62a8a75fb5f5f5153c41bed85dcb0e8e2ff4d5227d4ed722c36351c5eff7fe5fb4096#npm:19.3.0"],\
           ["@zag-js/core", "npm:1.47.0"],\
           ["@zag-js/react", "virtual:613c44c44ff3dd24594828135548a083981248dccf5b5158d376076720e4912a50200d4e2e4cd87fd95cacbcd4dcb885a6c4824412dc97813236bf95974fc634#npm:1.47.0"],\
           ["@zag-js/store", "npm:1.47.0"],\
           ["@zag-js/types", "npm:1.47.0"],\
           ["@zag-js/utils", "npm:1.47.0"],\
-          ["react", "npm:19.2.8"],\
-          ["react-dom", "virtual:d7d584432701e9ea6acdd476eb5d09493d9311a1872e43ddb39d153287f62a8a75fb5f5f5153c41bed85dcb0e8e2ff4d5227d4ed722c36351c5eff7fe5fb4096#npm:19.2.8"]\
+          ["react", "npm:19.3.1"],\
+          ["react-dom", "virtual:d7d584432701e9ea6acdd476eb5d09493d9311a1872e43ddb39d153287f62a8a75fb5f5f5153c41bed85dcb0e8e2ff4d5227d4ed722c36351c5eff7fe5fb4096#npm:19.3.1"]\
         ],\
         "packagePeers": [\
           "@types/react-dom",\
@@ -6074,13 +6074,13 @@ const RAW_RUNTIME_STATE =
         "packageDependencies": [\
           ["@emotion/is-prop-valid", null],\
           ["@types/emotion__is-prop-valid", null],\
-          ["@types/react", "npm:19.2.18"],\
-          ["@types/react-dom", "virtual:d7d584432701e9ea6acdd476eb5d09493d9311a1872e43ddb39d153287f62a8a75fb5f5f5153c41bed85dcb0e8e2ff4d5227d4ed722c36351c5eff7fe5fb4096#npm:19.2.4"],\
+          ["@types/react", "npm:19.3.4"],\
+          ["@types/react-dom", "virtual:d7d584432701e9ea6acdd476eb5d09493d9311a1872e43ddb39d153287f62a8a75fb5f5f5153c41bed85dcb0e8e2ff4d5227d4ed722c36351c5eff7fe5fb4096#npm:19.3.0"],\
           ["framer-motion", "virtual:d7d584432701e9ea6acdd476eb5d09493d9311a1872e43ddb39d153287f62a8a75fb5f5f5153c41bed85dcb0e8e2ff4d5227d4ed722c36351c5eff7fe5fb4096#npm:12.38.0"],\
           ["motion-dom", "npm:12.38.0"],\
           ["motion-utils", "npm:12.36.0"],\
-          ["react", "npm:19.2.8"],\
-          ["react-dom", "virtual:d7d584432701e9ea6acdd476eb5d09493d9311a1872e43ddb39d153287f62a8a75fb5f5f5153c41bed85dcb0e8e2ff4d5227d4ed722c36351c5eff7fe5fb4096#npm:19.2.8"],\
+          ["react", "npm:19.3.1"],\
+          ["react-dom", "virtual:d7d584432701e9ea6acdd476eb5d09493d9311a1872e43ddb39d153287f62a8a75fb5f5f5153c41bed85dcb0e8e2ff4d5227d4ed722c36351c5eff7fe5fb4096#npm:19.3.1"],\
           ["tslib", "npm:2.5.0"]\
         ],\
         "packagePeers": [\
@@ -7550,16 +7550,16 @@ const RAW_RUNTIME_STATE =
           ["@types/babel-plugin-react-compiler", null],\
           ["@types/opentelemetry__api", null],\
           ["@types/playwright__test", null],\
-          ["@types/react", "npm:19.2.18"],\
-          ["@types/react-dom", "virtual:d7d584432701e9ea6acdd476eb5d09493d9311a1872e43ddb39d153287f62a8a75fb5f5f5153c41bed85dcb0e8e2ff4d5227d4ed722c36351c5eff7fe5fb4096#npm:19.2.4"],\
+          ["@types/react", "npm:19.3.4"],\
+          ["@types/react-dom", "virtual:d7d584432701e9ea6acdd476eb5d09493d9311a1872e43ddb39d153287f62a8a75fb5f5f5153c41bed85dcb0e8e2ff4d5227d4ed722c36351c5eff7fe5fb4096#npm:19.3.0"],\
           ["@types/sass", null],\
           ["babel-plugin-react-compiler", null],\
           ["baseline-browser-mapping", "npm:2.10.19"],\
           ["caniuse-lite", "npm:1.0.30001579"],\
           ["next", "virtual:d7d584432701e9ea6acdd476eb5d09493d9311a1872e43ddb39d153287f62a8a75fb5f5f5153c41bed85dcb0e8e2ff4d5227d4ed722c36351c5eff7fe5fb4096#npm:16.4.5"],\
           ["postcss", "npm:8.5.23"],\
-          ["react", "npm:19.2.8"],\
-          ["react-dom", "virtual:d7d584432701e9ea6acdd476eb5d09493d9311a1872e43ddb39d153287f62a8a75fb5f5f5153c41bed85dcb0e8e2ff4d5227d4ed722c36351c5eff7fe5fb4096#npm:19.2.8"],\
+          ["react", "npm:19.3.1"],\
+          ["react-dom", "virtual:d7d584432701e9ea6acdd476eb5d09493d9311a1872e43ddb39d153287f62a8a75fb5f5f5153c41bed85dcb0e8e2ff4d5227d4ed722c36351c5eff7fe5fb4096#npm:19.3.1"],\
           ["sass", null],\
           ["sharp", "virtual:98646d5c1ab536efc5954355afed363850640cc7d57115a717881debad63856cb5c78d94c85a850bff03391723ff13868bf76f83a4e32704d5af72b65033dd09#npm:0.35.5"],\
           ["styled-jsx", "virtual:98646d5c1ab536efc5954355afed363850640cc7d57115a717881debad63856cb5c78d94c85a850bff03391723ff13868bf76f83a4e32704d5af72b65033dd09#npm:5.1.6"]\
@@ -8008,29 +8008,29 @@ const RAW_RUNTIME_STATE =
       }]\
     ]],\
     ["react", [\
-      ["npm:19.2.8", {\
-        "packageLocation": "../../../../../../runner/cache/others/berry/cache/react-npm-19.2.8-e1ddc6ce73-10c0.zip/node_modules/react/",\
+      ["npm:19.3.1", {\
+        "packageLocation": "../../../../../../runner/cache/others/berry/cache/react-npm-19.3.1-40d7671112-10c0.zip/node_modules/react/",\
         "packageDependencies": [\
-          ["react", "npm:19.2.8"]\
+          ["react", "npm:19.3.1"]\
         ],\
         "linkType": "HARD"\
       }]\
     ]],\
     ["react-dom", [\
-      ["npm:19.2.8", {\
-        "packageLocation": "../../../../../../runner/cache/others/berry/cache/react-dom-npm-19.2.8-c6755d77c7-10c0.zip/node_modules/react-dom/",\
+      ["npm:19.3.1", {\
+        "packageLocation": "../../../../../../runner/cache/others/berry/cache/react-dom-npm-19.3.1-9c943efb7d-10c0.zip/node_modules/react-dom/",\
         "packageDependencies": [\
-          ["react-dom", "npm:19.2.8"]\
+          ["react-dom", "npm:19.3.1"]\
         ],\
         "linkType": "SOFT"\
       }],\
-      ["virtual:d7d584432701e9ea6acdd476eb5d09493d9311a1872e43ddb39d153287f62a8a75fb5f5f5153c41bed85dcb0e8e2ff4d5227d4ed722c36351c5eff7fe5fb4096#npm:19.2.8", {\
-        "packageLocation": "./.yarn/__virtual__/react-dom-virtual-d8550cf2e2/7/runner/cache/others/berry/cache/react-dom-npm-19.2.8-c6755d77c7-10c0.zip/node_modules/react-dom/",\
+      ["virtual:d7d584432701e9ea6acdd476eb5d09493d9311a1872e43ddb39d153287f62a8a75fb5f5f5153c41bed85dcb0e8e2ff4d5227d4ed722c36351c5eff7fe5fb4096#npm:19.3.1", {\
+        "packageLocation": "./.yarn/__virtual__/react-dom-virtual-716df877ec/7/runner/cache/others/berry/cache/react-dom-npm-19.3.1-9c943efb7d-10c0.zip/node_modules/react-dom/",\
         "packageDependencies": [\
-          ["@types/react", "npm:19.2.18"],\
-          ["react", "npm:19.2.8"],\
-          ["react-dom", "virtual:d7d584432701e9ea6acdd476eb5d09493d9311a1872e43ddb39d153287f62a8a75fb5f5f5153c41bed85dcb0e8e2ff4d5227d4ed722c36351c5eff7fe5fb4096#npm:19.2.8"],\
-          ["scheduler", "npm:0.27.0"]\
+          ["@types/react", "npm:19.3.4"],\
+          ["react", "npm:19.3.1"],\
+          ["react-dom", "virtual:d7d584432701e9ea6acdd476eb5d09493d9311a1872e43ddb39d153287f62a8a75fb5f5f5153c41bed85dcb0e8e2ff4d5227d4ed722c36351c5eff7fe5fb4096#npm:19.3.1"],\
+          ["scheduler", "npm:0.28.0"]\
         ],\
         "packagePeers": [\
           "@types/react",\
@@ -8059,12 +8059,12 @@ const RAW_RUNTIME_STATE =
       ["virtual:d7d584432701e9ea6acdd476eb5d09493d9311a1872e43ddb39d153287f62a8a75fb5f5f5153c41bed85dcb0e8e2ff4d5227d4ed722c36351c5eff7fe5fb4096#npm:0.7.7", {\
         "packageLocation": "./.yarn/__virtual__/recoil-virtual-d7f81aa302/7/runner/cache/others/berry/cache/recoil-npm-0.7.7-4452f58b67-10c0.zip/node_modules/recoil/",\
         "packageDependencies": [\
-          ["@types/react", "npm:19.2.18"],\
-          ["@types/react-dom", "virtual:d7d584432701e9ea6acdd476eb5d09493d9311a1872e43ddb39d153287f62a8a75fb5f5f5153c41bed85dcb0e8e2ff4d5227d4ed722c36351c5eff7fe5fb4096#npm:19.2.4"],\
+          ["@types/react", "npm:19.3.4"],\
+          ["@types/react-dom", "virtual:d7d584432701e9ea6acdd476eb5d09493d9311a1872e43ddb39d153287f62a8a75fb5f5f5153c41bed85dcb0e8e2ff4d5227d4ed722c36351c5eff7fe5fb4096#npm:19.3.0"],\
           ["@types/react-native", null],\
           ["hamt_plus", "npm:1.0.2"],\
-          ["react", "npm:19.2.8"],\
-          ["react-dom", "virtual:d7d584432701e9ea6acdd476eb5d09493d9311a1872e43ddb39d153287f62a8a75fb5f5f5153c41bed85dcb0e8e2ff4d5227d4ed722c36351c5eff7fe5fb4096#npm:19.2.8"],\
+          ["react", "npm:19.3.1"],\
+          ["react-dom", "virtual:d7d584432701e9ea6acdd476eb5d09493d9311a1872e43ddb39d153287f62a8a75fb5f5f5153c41bed85dcb0e8e2ff4d5227d4ed722c36351c5eff7fe5fb4096#npm:19.3.1"],\
           ["react-native", null],\
           ["recoil", "virtual:d7d584432701e9ea6acdd476eb5d09493d9311a1872e43ddb39d153287f62a8a75fb5f5f5153c41bed85dcb0e8e2ff4d5227d4ed722c36351c5eff7fe5fb4096#npm:0.7.7"]\
         ],\
@@ -8089,15 +8089,15 @@ const RAW_RUNTIME_STATE =
           ["@fontsource/open-sans", "npm:5.3.1"],\
           ["@next/font", "virtual:d7d584432701e9ea6acdd476eb5d09493d9311a1872e43ddb39d153287f62a8a75fb5f5f5153c41bed85dcb0e8e2ff4d5227d4ed722c36351c5eff7fe5fb4096#npm:14.2.15"],\
           ["@types/node", "npm:24.19.5"],\
-          ["@types/react", "npm:19.2.18"],\
-          ["@types/react-dom", "virtual:d7d584432701e9ea6acdd476eb5d09493d9311a1872e43ddb39d153287f62a8a75fb5f5f5153c41bed85dcb0e8e2ff4d5227d4ed722c36351c5eff7fe5fb4096#npm:19.2.4"],\
+          ["@types/react", "npm:19.3.4"],\
+          ["@types/react-dom", "virtual:d7d584432701e9ea6acdd476eb5d09493d9311a1872e43ddb39d153287f62a8a75fb5f5f5153c41bed85dcb0e8e2ff4d5227d4ed722c36351c5eff7fe5fb4096#npm:19.3.0"],\
           ["eslint", "virtual:d7d584432701e9ea6acdd476eb5d09493d9311a1872e43ddb39d153287f62a8a75fb5f5f5153c41bed85dcb0e8e2ff4d5227d4ed722c36351c5eff7fe5fb4096#npm:10.17.0"],\
           ["eslint-config-next", "virtual:d7d584432701e9ea6acdd476eb5d09493d9311a1872e43ddb39d153287f62a8a75fb5f5f5153c41bed85dcb0e8e2ff4d5227d4ed722c36351c5eff7fe5fb4096#npm:16.1.6"],\
           ["firebase", "npm:12.12.1"],\
           ["framer-motion", "virtual:d7d584432701e9ea6acdd476eb5d09493d9311a1872e43ddb39d153287f62a8a75fb5f5f5153c41bed85dcb0e8e2ff4d5227d4ed722c36351c5eff7fe5fb4096#npm:12.38.0"],\
           ["next", "virtual:d7d584432701e9ea6acdd476eb5d09493d9311a1872e43ddb39d153287f62a8a75fb5f5f5153c41bed85dcb0e8e2ff4d5227d4ed722c36351c5eff7fe5fb4096#npm:16.4.5"],\
-          ["react", "npm:19.2.8"],\
-          ["react-dom", "virtual:d7d584432701e9ea6acdd476eb5d09493d9311a1872e43ddb39d153287f62a8a75fb5f5f5153c41bed85dcb0e8e2ff4d5227d4ed722c36351c5eff7fe5fb4096#npm:19.2.8"],\
+          ["react", "npm:19.3.1"],\
+          ["react-dom", "virtual:d7d584432701e9ea6acdd476eb5d09493d9311a1872e43ddb39d153287f62a8a75fb5f5f5153c41bed85dcb0e8e2ff4d5227d4ed722c36351c5eff7fe5fb4096#npm:19.3.1"],\
           ["recoil", "virtual:d7d584432701e9ea6acdd476eb5d09493d9311a1872e43ddb39d153287f62a8a75fb5f5f5153c41bed85dcb0e8e2ff4d5227d4ed722c36351c5eff7fe5fb4096#npm:0.7.7"],\
           ["reddit-clone", "workspace:."],\
           ["typescript", "patch:typescript@npm%3A5.9.3#optional!builtin<compat/typescript>::version=5.9.3&hash=5786d5"]\
@@ -8348,10 +8348,10 @@ const RAW_RUNTIME_STATE =
       }]\
     ]],\
     ["scheduler", [\
-      ["npm:0.27.0", {\
-        "packageLocation": "../../../../../../runner/cache/others/berry/cache/scheduler-npm-0.27.0-772f0dd512-10c0.zip/node_modules/scheduler/",\
+      ["npm:0.28.0", {\
+        "packageLocation": "../../../../../../runner/cache/others/berry/cache/scheduler-npm-0.28.0-94e213070c-10c0.zip/node_modules/scheduler/",\
         "packageDependencies": [\
-          ["scheduler", "npm:0.27.0"]\
+          ["scheduler", "npm:0.28.0"]\
         ],\
         "linkType": "HARD"\
       }]\
@@ -8808,10 +8808,10 @@ const RAW_RUNTIME_STATE =
           ["@babel/core", null],\
           ["@types/babel-plugin-macros", null],\
           ["@types/babel__core", null],\
-          ["@types/react", "npm:19.2.18"],\
+          ["@types/react", "npm:19.3.4"],\
           ["babel-plugin-macros", null],\
           ["client-only", "npm:0.0.1"],\
-          ["react", "npm:19.2.8"],\
+          ["react", "npm:19.3.1"],\
           ["styled-jsx", "virtual:98646d5c1ab536efc5954355afed363850640cc7d57115a717881debad63856cb5c78d94c85a850bff03391723ff13868bf76f83a4e32704d5af72b65033dd09#npm:5.1.6"]\
         ],\
         "packagePeers": [\
